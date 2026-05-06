@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Signup - TechShop</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    margin-top:100px;
+    display:inline-block;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+}
+
+input{
+    padding:10px;
+    margin:10px;
+    width:250px;
+}
+
+button{
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+<h2>Create Account</h2>
+
+<form action="signup.php" method="post">
+
+<input type="text" name="username" placeholder="Enter Username" required><br>
+
+<input type="email" name="email" placeholder="Enter Email" required><br>
+
+<input type="password" name="password" placeholder="Enter Password" required><br>
+
+<button type="submit">Signup</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
